@@ -1,0 +1,6 @@
+powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
+We Will be using UV instead of Pip. 
+
+
+.venv\Scripts\Activate
+We will activate the venv.
